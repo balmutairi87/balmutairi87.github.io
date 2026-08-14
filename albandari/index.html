@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>البندري</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --charcoal:#0d0c0b;
+    --ivory:#ece7de;
+    --gold:#c9a468;
+    --gray:#b9b2a6;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html,body{
+    background:var(--charcoal);
+    color:var(--ivory);
+    font-family:'Noto Naskh Arabic',serif;
+    scroll-behavior:smooth;
+  }
+  body{
+    height:100vh;
+    overflow-y:scroll;
+    scroll-snap-type:y mandatory;
+  }
+  .page{
+    height:100vh;
+    width:100%;
+    scroll-snap-align:start;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    padding:8vh 8vw;
+    text-align:center;
+  }
+  .page::before{
+    content:"";
+    position:absolute;
+    inset:22px;
+    border:1px solid rgba(201,164,104,0.25);
+    pointer-events:none;
+  }
+  .num{
+    position:absolute;
+    bottom:36px;
+    font-family:'Noto Naskh Arabic',serif;
+    font-size:13px;
+    letter-spacing:2px;
+    color:var(--gray);
+    opacity:.7;
+  }
+  .dot{
+    width:6px;height:6px;border-radius:50%;
+    background:var(--gold);
+    margin:0 auto 26px auto;
+  }
+  h1.title{
+    font-family:'Aref Ruqaa',serif;
+    font-weight:700;
+    font-size:clamp(48px,10vw,96px);
+    color:var(--gold);
+    letter-spacing:2px;
+    opacity:0;
+    animation:reveal 1.6s ease forwards;
+  }
+  .subtitle{
+    font-family:'Noto Naskh Arabic',serif;
+    color:var(--gray);
+    font-size:clamp(14px,2vw,18px);
+    margin-top:22px;
+    letter-spacing:3px;
+    opacity:0;
+    animation:reveal 1.6s ease .5s forwards;
+  }
+  h2{
+    font-family:'Aref Ruqaa',serif;
+    font-weight:700;
+    font-size:clamp(28px,4.5vw,44px);
+    color:var(--gold);
+    margin-bottom:34px;
+    opacity:0;
+    animation:reveal 1.4s ease forwards;
+  }
+  p.body{
+    font-family:'Noto Naskh Arabic',serif;
+    font-size:clamp(19px,2.6vw,27px);
+    line-height:2.4;
+    color:var(--ivory);
+    max-width:640px;
+    opacity:0;
+    animation:reveal 1.4s ease .35s forwards;
+  }
+  p.body em{
+    font-style:normal;
+    color:var(--gold);
+  }
+  .divider{
+    width:70px;
+    height:1px;
+    background:linear-gradient(to right, transparent, var(--gold), transparent);
+    margin:30px auto;
+    opacity:0;
+    animation:reveal 1.4s ease .7s forwards;
+  }
+  @keyframes reveal{
+    from{opacity:0; transform:translateY(14px);}
+    to{opacity:1; transform:translateY(0);}
+  }
+  .final video{
+    width:min(300px,70vw);
+    border-radius:2px;
+    border:1px solid rgba(201,164,104,0.4);
+    margin-top:30px;
+    opacity:0;
+    animation:reveal 1.6s ease .5s forwards;
+  }
+  .signature{
+    font-family:'Aref Ruqaa',serif;
+    color:var(--gray);
+    font-size:15px;
+    letter-spacing:4px;
+    margin-top:40px;
+    opacity:.75;
+  }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="page">
+  <div class="dot"></div>
+  <h1 class="title">البندري</h1>
+  <div class="subtitle">إهداءٌ لا يُشبه غيره</div>
+  <div class="num">١ / ١١</div>
+</section>
+
+<!-- 2 -->
+<section class="page">
+  <h2>نهرٌ لا يجفّ</h2>
+  <p class="body">كأنّ الشوق نهرٌ <em>لا يعرف الجفاف</em>،<br>
+  يجري في داخلي على الدوام.<br>
+  لم تُخفّف منه الأيام شيئاً،<br>
+  ولا أظنّه، مهما طال الزمن، سيهدأ يوماً.</p>
+  <div class="num">٢ / ١١</div>
+</section>
+
+<!-- 3 -->
+<section class="page">
+  <h2>غيابٌ لم نخترْه</h2>
+  <p class="body">هناك غيابٌ لم نخترْه،<br>
+  فُرض علينا كقدرٍ لا رأي لنا فيه.<br>
+  ومع ذلك، يبقى القلب <em>عاصياً على النسيان</em>،<br>
+  رافضاً أن يعتاد ما لم يرضَ به يوماً.</p>
+  <div class="num">٣ / ١١</div>
+</section>
+
+<!-- 4 -->
+<section class="page">
+  <h2>محادثةٌ لا تُغلق</h2>
+  <p class="body">كل يومٍ أعود إلى أول سطرٍ كتبناه معاً،<br>
+  أفتح تلك المحادثة كما يُفتح <em>كتابٌ عزيز</em>،<br>
+  من أوّله، إلى آخر صفحةٍ وصلنا إليها اليوم.</p>
+  <div class="num">٤ / ١١</div>
+</section>
+
+<!-- 5 -->
+<section class="page">
+  <h2>قريبةٌ رغم البُعد</h2>
+  <p class="body">تفصلنا مسافة، لكنّها لا تصل إلى القلب.<br>
+  فهناك حضورٌ <em>لا تمحوه الجغرافيا</em>،<br>
+  ووجهٌ يبقى الأقرب، مهما بَعُد.</p>
+  <div class="num">٥ / ١١</div>
+</section>
+
+<!-- 6 -->
+<section class="page">
+  <h2>غيرةٌ صامتة</h2>
+  <p class="body">تراقب من بعيد، وتغار حين تسمع ضحكةً عابرة،<br>
+  كأنّ كل التفاتةٍ أخرى<br>
+  تهدّد <em>مكانها</em> الذي لا يشاركها فيه أحد.</p>
+  <div class="num">٦ / ١١</div>
+</section>
+
+<!-- 7 -->
+<section class="page">
+  <h2>لا مكان لسواها</h2>
+  <p class="body">لكنّ الحقيقة أن لا أحد يشغل ذلك المكان غيرها.<br>
+  الآخرون يمرّون <em>كظلال عابرة</em>،<br>
+  ولا يترك مرورهم أثراً يُذكر.</p>
+  <div class="num">٧ / ١١</div>
+</section>
+
+<!-- 8 -->
+<section class="page">
+  <h2>لم أغادر مكاني</h2>
+  <p class="body">وحين يشتدّ بي الشوق،<br>
+  أجدني أبحث عنها في تفاصيل لا تشبهها،<br>
+  فأشعر، رغم كل شيء، أنّي <em>لم أغادر مكاني</em> بجانبها.</p>
+  <div class="num">٨ / ١١</div>
+</section>
+
+<!-- 9 -->
+<section class="page">
+  <h2>خيوطٌ تربطني بها</h2>
+  <p class="body">أُمسك بكل ما يعيدها إليّ،<br>
+  كأنّ الذكريات الصغيرة <em>خيوطٌ تربطني بها</em>،<br>
+  وكل تفصيل عابر يستحضرها من جديد.</p>
+  <div class="num">٩ / ١١</div>
+</section>
+
+<!-- 10 -->
+<section class="page">
+  <h2>سعد العبدالله</h2>
+  <p class="body">حتى حين أمرّ بمنطقتها،<br>
+  تسبقني الدموع <em>دون إذنٍ مني</em>،<br>
+  فهناك أماكن تحمل أثرها في صمتها،<br>
+  وتكفي وحدها لتُبكيني.</p>
+  <div class="num">١٠ / ١١</div>
+</section>
+
+<!-- 11 -->
+<section class="page final">
+  <div class="dot"></div>
+  <h2>إليها</h2>
+  <p class="body">كل هذه الصفحات محاولة، لا أكثر،<br>
+  أن أقول ما <em>لا تكفيه الكلمات</em>.<br>
+  شوقٌ باقٍ، وحبٌّ لم يتغيّر.</p>
+  <video src="song.mp4" controls playsinline></video>
+  <div class="divider"></div>
+  <div class="signature">البندري</div>
+  <div class="num">١١ / ١١</div>
+</section>
+
+</body>
+</html>
