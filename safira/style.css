@@ -52,3 +52,4 @@ table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th{f
 .ltr{direction:ltr;text-align:left}.load{height:3px;margin:20px 16px;background:linear-gradient(90deg,var(--line),var(--gold),var(--line));background-size:200%;animation:ld 1.1s linear infinite}@keyframes ld{to{background-position:-200%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .bar:has(.ib:nth-of-type(4)) h1{font-size:16px;white-space:normal;line-height:1.3}
+.hero img.crest{display:block}
